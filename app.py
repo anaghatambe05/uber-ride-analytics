@@ -49,7 +49,7 @@ section[data-testid="stSidebar"] {
 """, unsafe_allow_html=True)
 
 # Load dataset
-df = pd.read_csv("data/uber_cleaned.csv")
+df = pd.read_csv("uber_cleaned.csv")
 df["date"] = pd.to_datetime(df["date"], errors="coerce")
 
 # Sidebar filters
